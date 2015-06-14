@@ -10,6 +10,6 @@ npm install
 
 To run tests run:
 
-npm run test
+npm run tests
 
 
